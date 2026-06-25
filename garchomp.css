@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap');
+
+body {
+    font-family: 'Cinzel', serif;
+    background: hsl(228, 98% , 11%);
+    color: #000;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    background: hsl(228, 52%, 39%);
+    border-radius: 15px;
+    border: 3px solid #ff9933; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    color: #fff;
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 15px;
+    color: #ffcc33; 
+    text-shadow: 1px 1px 3px #000;
+}
+
+h2 {
+    margin-top: 25px;
+    color: #ffcc33;
+    border-bottom: 1px solid #ffcc33;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+img#pokemon {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px;
+    border: 3px solid #ff9933; 
+    border-radius: 10px;
+}
+
+.type-icons {
+    margin: 10px 0;
+}
+
+.type-icons img {
+    width: 50px;
+    height: 50px;
+    margin: 0 5px;
+    border-radius: 8px;
+    border: 2px solid #fff;
+}
+
+p {
+    font-size: 1.1em;
+    margin: 5px 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 20px 0;
+}
+
+.moves li, .weakness li, .resistances li {
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.moves li { background: hsl(228, 85%, 67%); color: #fff; }       
+.weakness li { background: #ff3300; color: #fff; }    
+.resistances li { background: #ff9933; color: #000; } 
+
+a.back-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 1em;
+    background: #ff9933;
+    color: #000;
+    text-decoration: none;
+    border-radius: 12px;
+    border: 2px solid #fff;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
